@@ -1,0 +1,26 @@
+{
+  "name": "mccp-relayer",
+  "version": "0.1.0-phase1",
+  "description": "MolePin Cross-Chain Protocol relayer (Phase 1 reference)",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "migrate": "knex migrate:latest"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "tronweb": "^6.0.0",
+    "pg": "^8.13.0",
+    "knex": "^3.1.0",
+    "ioredis": "^5.4.1",
+    "bullmq": "^5.20.0",
+    "express": "^4.21.1",
+    "pino": "^9.5.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
